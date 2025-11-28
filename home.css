@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+}
+.super{
+    display: flex;
+    /* background-color: #7fffd4; */
+    padding: 15px;
+    max-width: 85%;
+    margin: 0% auto;
+    
+    justify-content: space-evenly;
+}
+.writing-descriptions{
+    font-size: 3.5rem;
+    color: #085C11E8;
+}
+.details{
+    margin: 15px 0;
+    font-family: "Poppins", sans-serif;
+}
+.listings{
+    margin: 20px 0;
+    font-family: "Poppins", sans-serif;
+}
+.continue{
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    background-color:#085C11E8;
+    color: white;
+
+}
