@@ -28,5 +28,77 @@
     border: none;
     background-color:#085C11E8;
     color: white;
-
 }
+.services{
+    max-width: 85%;
+    margin: 0 auto;
+}
+.card-parent{
+    display: flex; 
+    gap: 20px;
+    justify-content: center;  
+}
+.card-parent > div{
+    color: white;
+    text-align: center;
+     padding: 15px;
+     border-radius: 15px;
+     width: 478px;
+     margin-top: 70px;
+     margin-bottom: 50px;
+    background-color: darkgreen
+}
+h3{
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.card-desc{
+    color: #FFFFFFB5;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    
+}
+/* .card-icon{
+    width: 130px;
+} */
+.customers{
+    max-width: 85%;
+    margin: 0 auto;
+    /* background-color: aquamarine; */
+}
+.picture-parent{
+    display: flex;
+    gap: 40px;
+    
+}
+.picture-parent >div{
+    /* background-color: #0D4512; */
+    color: white;
+    text-align: center;
+    width: 400px;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+    border-top-right-radius: 100px ;
+    border-bottom-left-radius: 100px;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-style: solid;
+    border-width: 4px;
+    border-color: #0D4512 ;
+}
+h3{
+    margin-bottom: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    color: #0D4512;
+}
+.picture-desc{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: black;
+}
+
+
