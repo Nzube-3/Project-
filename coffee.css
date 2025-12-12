@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+}
+.villian{
+    display: flex;
+    /* background-color: aquamarine; */
+    background-color: #2F1F14;
+    margin: 0 auto;
+    /* padding: 10px; */
+    justify-content: space-around;
+    max-width: 80%
+}
+nav{
+    position: absolute;
+    display: flex;
+    width: 75%;
+    gap: 14%;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+
+}
+.bg-text{
+    font-size: 2rem;
+    color: #FFFFFF;
+    padding-top: 145px;
+    margin-left: 95px;
+    font-family: "Pompiere", sans-serif;;
+
+}
+.bg-desc{
+    font-size: 10px;
+    color: #FFFFFF;
+    margin-left: 95px;
+    font-family: "Galada", cursive;
+    font-size: 10.5px;
+}
+.listings{
+    display: flex;
+    gap: 20px;
+    background-color: #6F4436;
+    color: #FFFFFF;
+    font-size: 13px;
+    align-items: center;
+}
+.home{
+    background-color: #FFFFFF;
+    color: #6F4436;
+    font-family: "Poppins", sans-serif;
+    border-color: #FFFFFF;
+    border-width: 1px;
+}
+*{
+    margin: 0;
+}
+.coffee-set{
+    display: flex;
+    background-color: aqua;
+    background-color: #DBBCA1;
+    padding: 20px;
+    max-width: 77%;
+    margin: 0 auto;
+    gap: 10%;
+}
+h3{
+    font-size: 2rem;
+    color: #220404;
+    font-family: "Poppins", sans-serif;
+}
+.elevating{
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
+.descriptions{
+    padding: 20px 0;
+    font-family: "Inter", sans-serif;
+}
+.writings{
+    padding-bottom: 20px;
+    font-family: "Inter", sans-serif;
+}
+.readmore{
+    padding: 3px;
+    background-color: #2F1F14;
+    color: #FFFFFF;
+    border: none;
+    font-family: "Inter", sans-serif;
+}
